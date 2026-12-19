@@ -1,6 +1,9 @@
 # 冒险 The Adventure
 > (原创关卡出自跳舞的线社区版，关卡详细解析摘要)
 
+> [!IMPORTANT]
+> 以下为个人解析，欢迎他人编辑补充！
+
 DLFM wiki介绍:
 
 冒险（The Adventure）是主要由Haru和枫炎设计的一个自然风关卡，关卡讲述了一位冒险家深夜从村庄出发而经历的奇幻冒险之旅。
@@ -9,7 +12,7 @@ DLFM wiki介绍:
 
 制作人员:
 
-Haru1753、枫炎、ghost
+Haru1753、枫炎DL、ghost
 
 关卡代码:
 Adventure
