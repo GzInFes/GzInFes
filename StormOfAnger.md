@@ -6,7 +6,7 @@
 
 **DLFM wiki介绍:**
 
-Storm of Anger是枫炎根据Through The Fog中的Storm of Anger和跳舞的线中风暴的早期版本设计的完整版关卡。本关卡几乎全程根据曲目弦乐采音，导致整体难度上升，在跳舞的线社区版中排序位于赛车之后，成为DLCE中难度最高的关卡。
+**Storm of Anger** 是枫炎根据Through The Fog中的Storm of Anger和跳舞的线中风暴的早期版本设计的完整版关卡。本关卡几乎全程根据曲目弦乐采音，导致整体难度上升，在跳舞的线社区版中排序位于赛车之后，成为DLCE中难度最高的关卡。
 
 ## 基本信息
 
